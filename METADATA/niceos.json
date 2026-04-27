@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-extutils-cchecker:perl-extutils-cchecker:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::CBuilder)",
+      "perl(Module::Build)",
+      "perl(Test2::V0)",
+      "perl(Test::Pod) >= 1.00"
+    ],
+    "Requires": [
+      "perl(Module::Build)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-ExtUtils-CChecker@0.12-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f7374ce78808d63efff504897774ca4cc17af7fc2c903a39bebef616d2239936",
+  "metadata_format": 2,
+  "package_dir": "perl-ExtUtils-CChecker",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-ExtUtils-CChecker.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "ExtUtils-CChecker-0.12.tar.gz",
+        "gost12": "2b8a2e06b3ba324787cf0d1c07179346f85adeea7d45b3013b9c10052ebe14aa",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "ExtUtils-CChecker-0.12.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/ExtUtils/ExtUtils-CChecker-0.12.tar.gz",
+        "sha256": "8b87d145337dec1ee754d30871d0b105c180ad4c92c7dc0c7fadd76cec8c57d3",
+        "size": 21019,
+        "token": "https://cpan.metacpan.org/modules/by-module/ExtUtils/ExtUtils-CChecker-0.12.tar.gz",
+        "wanted": "ExtUtils-CChecker-0.12.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.12-1",
+    "gost12": "bac8f2ab273f3d484f9f160929ed6fd6c576ab5d651fb59daf9b0d0880ae9ce4",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-ExtUtils-CChecker",
+    "preprocessed_sha256": "ed03c7e1787a352b8b336e6113bdde6fdc317c10bafe0494dbcfa5146d7abbc1",
+    "release": "1",
+    "sha256": "321bfb762689524e80748cc93dc2741650ca2eadb4a61d8686da517926418903",
+    "summary": "Configure-time C feature checks for Perl modules",
+    "url": "https://metacpan.org/release/ExtUtils-CChecker",
+    "version": "0.12"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

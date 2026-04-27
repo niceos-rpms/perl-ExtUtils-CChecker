@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "ExtUtils-CChecker-0.12.tar.gz",
+      "gost12": "2b8a2e06b3ba324787cf0d1c07179346f85adeea7d45b3013b9c10052ebe14aa",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "ExtUtils-CChecker-0.12.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/ExtUtils/ExtUtils-CChecker-0.12.tar.gz",
+      "sha256": "8b87d145337dec1ee754d30871d0b105c180ad4c92c7dc0c7fadd76cec8c57d3",
+      "size": 21019,
+      "token": "https://cpan.metacpan.org/modules/by-module/ExtUtils/ExtUtils-CChecker-0.12.tar.gz",
+      "wanted": "ExtUtils-CChecker-0.12.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-ExtUtils-CChecker",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.12-1",
+    "name": "perl-ExtUtils-CChecker",
+    "release": "1",
+    "version": "0.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-ExtUtils-CChecker.spec",
+    "gost12": "bac8f2ab273f3d484f9f160929ed6fd6c576ab5d651fb59daf9b0d0880ae9ce4",
+    "preprocessed_sha256": "ed03c7e1787a352b8b336e6113bdde6fdc317c10bafe0494dbcfa5146d7abbc1",
+    "sha256": "321bfb762689524e80748cc93dc2741650ca2eadb4a61d8686da517926418903"
+  }
+}
